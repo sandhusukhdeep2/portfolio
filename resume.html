@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Résumé — Sukhdeep Singh Sandhu · Applied AI Engineer</title>
+<meta name="description" content="Résumé of Sukhdeep Singh Sandhu — applied AI engineer, multi-agent systems, MCP & agent governance, iOS & full-stack. PDF available.">
+<link rel="canonical" href="https://sandhusukhdeep2.github.io/portfolio/resume.html">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#0012d6;--blue-deep:#000ea6;--ink:#0b0d12;--gray:#3d4455;--gray-soft:#5b6377;
+    --line:#d9dbe4;--black:#06060a;--mute:#9aa1b2;--gray-dark:#7d8394;
+    --font:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#e8eaf1;font-family:var(--font);color:var(--ink);line-height:1.5}
+  a{color:inherit;text-decoration:none}
+
+  .page{width:210mm;min-height:297mm;background:#fff;margin:24px auto;box-shadow:0 20px 60px -20px rgba(10,15,40,.35);position:relative}
+
+  /* header band */
+  .head{background:var(--blue);color:#fff;padding:8mm 18mm 7mm;display:flex;justify-content:space-between;align-items:center;gap:16mm}
+  .head .mono{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:rgba(255,255,255,.75);margin-bottom:5px}
+  .head h1{font-size:27px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+  .head .role{font-size:14px;font-weight:500;color:rgba(255,255,255,.9);margin-top:5px}
+  .head .contact{font-family:var(--mono);font-size:10px;color:#fff;margin-top:8px;line-height:1.7}
+  .head .contact b{font-weight:600}
+  .head .pic{width:24mm;height:24mm;border-radius:50%;overflow:hidden;border:3px solid #fff;flex:none;background:var(--blue-deep)}
+  .head .pic img{width:100%;height:100%;object-fit:cover;object-position:35% 25%}
+
+  /* body */
+  .body{padding:5mm 18mm 6.5mm}
+  .sec{margin-bottom:4mm;break-inside:avoid}
+  .sec h2{font-family:var(--mono);font-size:9.5px;font-weight:600;letter-spacing:.14em;color:var(--blue);text-transform:uppercase;padding-bottom:2mm;border-bottom:1px solid var(--line);margin-bottom:2mm}
+  .profile{font-size:12px;color:var(--gray);max-width:170mm;line-height:1.45}
+  .profile strong{color:var(--ink);font-weight:600}
+
+  .job{display:grid;grid-template-columns:44mm 1fr;gap:6mm;padding:1.8mm 0;border-bottom:1px solid #ececf2;break-inside:avoid}
+  .job:last-child{border-bottom:none}
+  .job .when{font-family:var(--mono);font-size:10px;font-weight:600;color:var(--blue)}
+  .job .when span{display:block;color:var(--gray-soft);font-weight:400;margin-top:2px;font-size:9.5px}
+  .job h3{font-size:14.5px;font-weight:700;letter-spacing:-.01em}
+  .job .co{font-size:11.5px;font-weight:600;color:var(--gray);margin:1px 0 1.6mm}
+  .job ul{list-style:none;font-size:10.5px;color:var(--gray);line-height:1.4}
+  .job li{padding:.8mm 0 .8mm 4mm;position:relative}
+  .job li::before{content:'';position:absolute;left:0;top:.72em;width:2mm;height:2mm;background:var(--blue);border-radius:.5mm}
+  .job li b{color:var(--ink);font-weight:600}
+
+  .edu{display:grid;grid-template-columns:44mm 1fr;gap:6mm;padding:2mm 0}
+  .edu .when{font-family:var(--mono);font-size:10px;font-weight:600;color:var(--blue)}
+  .edu h3{font-size:14px;font-weight:700}
+  .edu p{font-size:12px;color:var(--gray)}
+
+  .skills{display:grid;grid-template-columns:1fr 1fr;gap:3mm 8mm}
+  .sk{border:1px solid var(--line);border-radius:4mm;padding:3mm 4mm;break-inside:avoid}
+  .sk .cat{font-family:var(--mono);font-size:9px;font-weight:600;letter-spacing:.1em;color:var(--blue);text-transform:uppercase;margin-bottom:2mm}
+  .sk h3{font-size:13px;font-weight:700;margin-bottom:2mm}
+  .sk p{font-size:11px;color:var(--gray);line-height:1.45}
+
+  .avail{background:var(--black);color:#fff;border-radius:4mm;padding:4mm 5mm;display:flex;align-items:center;gap:5mm;break-inside:avoid}
+  .avail .dot{width:3mm;height:3mm;border-radius:50%;background:#1d9e5f;flex:none}
+  .avail p{font-size:11.5px;color:rgba(255,255,255,.9);line-height:1.45}
+  .avail p b{color:#fff;font-weight:600}
+  .langs{margin-top:3mm;font-family:var(--mono);font-size:10px;color:var(--gray-soft)}
+
+  /* web-only helpers */
+  .dl{position:fixed;top:20px;right:20px;z-index:5;background:var(--blue);color:#fff;font-weight:600;font-size:14px;padding:12px 20px;border-radius:12px;box-shadow:0 14px 34px -12px rgba(0,18,214,.6);font-family:var(--font)}
+  .dl:hover{background:var(--blue-deep)}
+  .back{position:fixed;top:20px;left:20px;z-index:5;font-family:var(--mono);font-size:12px;color:var(--gray)}
+  .back:hover{color:var(--blue)}
+
+  @page{size:A4;margin:0}
+  @media print{
+    body{background:#fff}
+    .page{margin:0;box-shadow:none;page-break-after:always}
+    .page:last-child{page-break-after:auto}
+    .dl,.back{display:none}
+  }
+</style>
+</head>
+<body>
+
+<a class="back" href="index.html">← Portfolio</a>
+<a class="dl" href="Sukhdeep-Singh-Sandhu-Resume.pdf">↓ Download PDF</a>
+
+<div class="page">
+  <div class="head">
+    <div>
+      <div class="mono">/ RESUME · 2026 · NSW · AUSTRALIA</div>
+      <h1>Sukhdeep Singh Sandhu</h1>
+      <div class="role">Applied AI Engineer — Multi-Agent Systems · MCP · Agent Governance · iOS &amp; Full-Stack</div>
+      <div class="contact">
+        <b>sandhusukhdeep2@gmail.com</b> · Wagga Wagga / Sydney, NSW, Australia<br>
+        github.com/sandhusukhdeep2 · linkedin.com/in/sukhdeep-singh-sandhu2 · sandhusukhdeep2.github.io/portfolio
+      </div>
+    </div>
+    <div class="pic"><img src="photo.jpg" alt="Portrait of Sukhdeep Singh Sandhu"></div>
+  </div>
+  <div class="body">
+    <div class="sec">
+      <h2>Profile</h2>
+      <p class="profile">Applied AI engineer building <strong>multi-agent systems</strong> — the orchestration, verification and governance layers around LLMs that make agents reliable in production. Solo shipper: five products built end to end, from an open-source macOS agent platform and App Store iOS apps to a 779-test Next.js platform. <strong>Open to senior applied-AI, agent-systems and founding-engineer roles</strong> — Sydney, Melbourne or remote; contracts welcome.</p>    </div>
+    <div class="sec">
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="when">JUL 2026 → NOW<span>Remote · Wagga Wagga, NSW</span></div>
+        <div>
+          <h3>Founder &amp; Engineer — SC Prism</h3>
+          <div class="co">Self-employed · Open source (Apache-2.0)</div>
+          <ul>
+            <li>Designed and built solo a macOS app that runs Claude, Gemini and local models as <b>separate agents on one board</b>, with a hash-chained, replayable record of every action. First release Sep 2026; <b>v0.2.2</b> shipped Nov 2026.</li>
+            <li>Core decision: <b>a model never orchestrates models</b> — deterministic code chairs every multi-agent run.</li>
+            <li>Zero-token verification gates (own tests, lint and build run before any AI judge); keyword privacy gate keeps credential-bearing text on local models; MCP tool use, Agent Skills, and a route policy learned from verified runs, gated on golden-task regression tests.</li>
+            <li>Stack: TypeScript · Rust · Python · Tauri · MCP · Ollama/local inference. Apache-2.0, no telemetry, no accounts.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">MAY 2026 → NOW<span>Freelance · Remote</span></div>
+        <div>
+          <h3>Technical Lead &amp; iOS Engineer — Log Mc</h3>
+          <div class="co">Freelance, for partner company · Live on the App Store</div>
+          <ul>
+            <li>Took the product from a partner company's brief to a <b>live App Store release in ~2 months</b> (Jul 2026): iOS app that reads Australian NHVR fatigue rules and tells heavy-vehicle drivers, in plain words, when they can start and what a break buys back.</li>
+            <li>Built the SwiftUI &amp; SwiftData client and the <b>NHVR fatigue-rules engine</b>; Sign in with Apple, iCloud-only storage — no servers, no trackers. Handled App Store launch preparation and the product website.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">JUL 2025 → NOW<span>Hybrid · Wagga Wagga, NSW</span></div>
+        <div>
+          <h3>Full-Stack Engineer — OrkutClub</h3>
+          <div class="co">Technoimpact Pty Ltd · Part-time</div>
+          <ul>
+            <li>Shipped Phase-1 frontend solo in <b>~10 weeks</b> with an AI-augmented workflow — ~150 React 19 components on Next.js 16, TypeScript strict, Tailwind v4, Vitest with <b>779 tests</b>.</li>
+            <li>Designed 7 distinct account archetypes (Individuals, NGOs, Corporates, Local Heroes, Living Legends, Open/Private Clubs); built the authenticated dashboard, feed with threaded comments, peer-to-peer token transfer flow, wallet with chart, events calendar, achievements and marketplace — dark mode throughout, 375px up.</li>
+            <li>Production deploy via Passenger on Hostinger (cache-header strategy resolving a CSS-chunk hash drift on prod). <b>Demoed live to a sitting NSW state minister.</b></li>
+          </ul>
+        </div>
+      </div>
+      <div class="job">
+        <div class="when">JUN 2022 → NOW<span>Sydney · themes sold since 2019</span></div>
+        <div>
+          <h3>WordPress Developer — SlashCreative</h3>
+          <div class="co">Elite ThemeForest Author · Part-time</div>
+          <ul>
+            <li><b>2,400+ commercial sales</b> across ThemeForest (Moppers, Psychare and more).</li>
+            <li>Custom plugins, theme-customizer options, custom post types &amp; ACF, REST-API integrations; security-first code and complex theme/plugin debugging.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+  <div class="body" style="padding-top:14mm">
+    <div class="sec">
+      <h2>Education</h2>
+      <div class="edu">
+        <div class="when">2020 – 2022</div>
+        <div><h3>Federation University Australia</h3><p>Master of Technology — Computer Software Engineering</p></div>
+      </div>
+      <div class="edu">
+        <div class="when">2012 – 2016</div>
+        <div><h3>Punjab Technical University</h3><p>B.Tech — Computational Science</p></div>
+      </div>
+    </div>
+    <div class="sec">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="sk"><div class="cat">iOS · APPLE</div><h3>Swift / Swift ecosystem</h3><p>SwiftUI · SwiftData · MVVM · HealthKit · watchOS · App Intents · CoreML · Vision · Apple Intelligence (@Generable) · Sign in with Apple · iCloud</p></div>
+        <div class="sk"><div class="cat">AI SYSTEMS</div><h3>Agent harnesses</h3><p>MCP · Agent Skills · multi-agent orchestration · verification gating · hash-chained audit ledgers · Ollama / local inference · Claude Code &amp; Cursor workflows</p></div>
+        <div class="sk"><div class="cat">WEB</div><h3>TypeScript / React</h3><p>React 19 · Next.js 16 (App Router) · TypeScript strict · Tailwind v4 · Vitest · Node/Passenger deployment · WordPress · PHP</p></div>
+        <div class="sk"><div class="cat">DESKTOP &amp; CORE</div><h3>Systems &amp; practice</h3><p>Tauri · Rust · Python · git · golden-task regression gates · test-first discipline — tests that fail without the fix</p></div>
+      </div>
+      <div class="langs">LANGUAGES — ENGLISH · HINDI · PUNJABI</div>
+    </div>
+    <div class="sec">
+      <h2>Availability</h2>
+      <div class="avail">
+        <span class="dot"></span>
+        <p><b>Open to senior applied-AI, agent-systems and founding-engineer roles</b> — Sydney, Melbourne or remote (on-site/hybrid welcome). Also available for contract work in iOS and full-stack development.</p>
+      </div>
+      <div class="langs">PORTFOLIO — SANDHUSUKHDEEP2.GITHUB.IO/PORTFOLIO · REFERENCES &amp; CODE SAMPLES AVAILABLE ON REQUEST</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
