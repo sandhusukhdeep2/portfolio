@@ -19,7 +19,8 @@
 <meta name="theme-color" content="#d9d4cb">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"></noscript>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23dd7d1f'/%3E%3Cpath d='M10 22 L16 10 L22 22 Z' fill='%23fff'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {
@@ -49,7 +50,7 @@
     --faint:#625a4a;
     --orange:#dd7d1f;
     --orange-deep:#c26714;
-    --btn:#b26315;
+    --btn:#a75c12;
     --dark:#241f18;
     --line:#c3bcae;
     --green:#3f7d5c;
@@ -94,7 +95,8 @@
     .logo .mark{width:28px;height:28px}
     .nav-right{gap:10px}
   }
-  @media(max-width:480px){.nav-pill a:not(.active){display:none}}
+  @media(max-width:480px){.nav-pill a:not(.active){display:none}.nav-right .btn-sm{display:none}.logo .word{display:none}}
+  @media(max-width:960px){.hero-side{align-items:center}.hero-note{align-self:center;text-align:center}}
 
   /* ---------- buttons ---------- */
   .btn{
@@ -137,7 +139,7 @@
   @media(max-width:960px){.hero-grid{grid-template-columns:1fr;min-height:0}}
   .hero-copy{position:relative;z-index:2;max-width:760px}
   .slash{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--orange);margin-bottom:20px;animation:fadeUp .8s ease .15s both}
-  h1{font-size:clamp(30px,4.2vw,54px);font-weight:800;line-height:1.06;letter-spacing:-.01em;margin-bottom:28px}
+  h1{font-size:clamp(30px,4.2vw,54px);font-weight:800;line-height:1.06;letter-spacing:-.01em;margin-bottom:28px;overflow-wrap:break-word}
   .ln{display:block;overflow:hidden;padding:.05em 0}
   .ln>i{display:block;font-style:normal;transform:translateY(115%);animation:lineUp .9s cubic-bezier(.16,.8,.24,1) both}
   .ln:nth-child(1)>i{animation-delay:.2s}
@@ -147,7 +149,7 @@
   @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
   .btn-row{display:flex;flex-wrap:wrap;gap:14px;position:relative;z-index:3;animation:fadeUp .8s ease .65s both}
   .avail{
-    display:inline-flex;align-items:center;gap:9px;margin-top:26px;
+    display:inline-flex;align-items:center;gap:9px;margin-top:26px;max-width:100%;flex-wrap:wrap;
     font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
     background:var(--white);border:1px solid var(--line);border-radius:999px;padding:10px 16px;
     box-shadow:0 8px 20px -10px rgba(70,55,30,.3);animation:fadeUp .8s ease .85s both;
@@ -183,7 +185,7 @@
   .ring-meta{font-size:9px;line-height:1.7;color:#9b937f}
   .ring-meta b{color:#fff;font-size:12px;display:block}
   .macro{display:flex;gap:6px;margin-bottom:14px}
-  .macro .m{flex:1;background:#2a251c;border-radius:9px;padding:7px 8px;font-size:8px;color:#8f8672}
+  .macro .m{flex:1;background:#2a251c;border-radius:9px;padding:7px 8px;font-size:8px;color:#b8ad96}
   .macro .m b{display:block;font-size:10px;color:#e0d8c4;margin-top:2px}
   .meal{display:flex;align-items:center;gap:8px;font-size:9px;color:#a89e87;padding:6px 0;border-top:1px solid #2c261c}
   .meal .dot{width:7px;height:7px;border-radius:50%;background:var(--orange);flex:none;animation:dotPulse 2.4s ease-in-out infinite}
@@ -371,7 +373,7 @@
       <a class="btn btn-orange btn-sm" href="#contact">CONTACT</a>
       <a href="#top" class="logo" aria-label="Sukhdeep Sandhu — home">
         <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 18 L12 6 L18 18 Z" fill="#fff"/></svg></span>
-        SANDHU
+        <span class="word">SANDHU</span>
       </a>
     </div>
   </div>
@@ -464,7 +466,7 @@
         </div>
         <div class="go">VIEW <span>↗</span></div>
       </a>
-      <a class="proj reveal" href="https://github.com/sandhusukhdeep2/log-mc-site" target="_blank" rel="noopener">
+      <a class="proj reveal" href="https://apps.apple.com/au/app/log-mc-truck-logbook/id6776246904" target="_blank" rel="noopener">
         <div class="idx">02</div>
         <div>
           <h3>LOG MC <span class="badge">iOS · LIVE ON APP STORE</span></h3>
@@ -491,7 +493,7 @@
         </div>
         <div class="go">VIEW <span>↗</span></div>
       </a>
-      <a class="proj reveal" href="https://themeforest.net" target="_blank" rel="noopener">
+      <a class="proj reveal" href="https://themeforest.net/user/slashcreative" target="_blank" rel="noopener">
         <div class="idx">05</div>
         <div>
           <h3>WORDPRESS THEMES <span class="badge">THEMEFOREST · ELITE AUTHOR</span></h3>
@@ -679,30 +681,40 @@
   document.querySelectorAll('.num[data-count]').forEach(el=>cio.observe(el));
 
   // scroll-spy: highlight the nav pill for the section in view (keyboard/AT too via aria-current)
+  // layout offsets are cached and re-measured on resize — no forced reflow per scroll frame
   const secs = [...document.querySelectorAll('header[id], section[id]')];
   const links = {};
   document.querySelectorAll('.nav-pill a').forEach(a=>{ links[a.getAttribute('href').slice(1)] = a; });
+  let offsets = [], maxScroll = 0;
+  function measure(){
+    offsets = secs.map(s=>s.offsetTop);
+    maxScroll = document.documentElement.scrollHeight - innerHeight;
+  }
   function spyNow(){
     const y = scrollY + 140; let cur = 'top';
-    for(const s of secs){ if(s.offsetTop <= y) cur = s.id; }
+    for(let i = 0; i < secs.length; i++){ if(offsets[i] <= y) cur = secs[i].id; }
     for(const k in links){
       const on = k === cur;
       links[k].classList.toggle('active', on);
       if(on) links[k].setAttribute('aria-current','true'); else links[k].removeAttribute('aria-current');
     }
   }
-  addEventListener('scroll', spyNow, {passive:true}); spyNow();
+  addEventListener('scroll', spyNow, {passive:true});
 
   // scroll-progress bar
   const prog = document.querySelector('.prog');
   let raf = null;
   function updProg(){
     raf = null;
-    const max = document.documentElement.scrollHeight - innerHeight;
-    prog.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+    prog.style.transform = `scaleX(${maxScroll > 0 ? scrollY / maxScroll : 0})`;
   }
   addEventListener('scroll', ()=>{ if(!raf) raf = requestAnimationFrame(updProg); }, {passive:true});
-  updProg();
+  let rt = null;
+  addEventListener('resize', ()=>{ clearTimeout(rt); rt = setTimeout(()=>{ measure(); spyNow(); updProg(); }, 150); }, {passive:true});
+  // measure after fonts/layout settle so cached offsets are accurate
+  measure(); spyNow(); updProg();
+  setTimeout(measure, 400);
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
 
   // hero parallax — watermark drifts right, giant word drifts left as you scroll
   const wm = document.querySelector('.watermark'), giant = document.querySelector('.giant');
