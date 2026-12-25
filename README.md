@@ -4,9 +4,9 @@ Applied AI Engineer · Multi-Agent Systems, MCP & Agent Governance · iOS & Full
 
 **Live:** https://sandhusukhdeep2.github.io/portfolio/
 
-Single-page portfolio built by hand — one `index.html`, no frameworks, no trackers, no analytics.
+Single-page portfolio built by hand — one `index.html` + portrait, no frameworks, no trackers, no analytics.
 
-- Warm beige / burnt-orange premium theme
+- Electric-blue / white / black premium theme with circle geometry, full-screen menu, dot dividers and a giant footer wordmark
 - Scroll-reveal, count-up stats, marquee, 3D pointer-tilt hero mock, parallax, spotlight cards
 - SEO: JSON-LD `Person` schema, Open Graph, canonical, `sitemap.xml`, `robots.txt`
 - Accessibility: skip link, focus-visible states, `aria-current` scroll-spy, WCAG-contrast palette, `prefers-reduced-motion` support
