@@ -22,6 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230012d6'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="photo.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -291,7 +292,7 @@
   footer{background:var(--blue);color:#fff;padding:70px 0 0;overflow:hidden}
   .foot-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-bottom:80px}
   @media(max-width:760px){.foot-cols{grid-template-columns:repeat(2,1fr)}}
-  .foot-col h4{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.12em;color:rgba(255,255,255,.7);margin-bottom:18px;text-transform:uppercase}
+  .foot-col h3{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.12em;color:rgba(255,255,255,.7);margin-bottom:18px;text-transform:uppercase}
   .foot-col a,.foot-col span{display:block;font-size:17px;font-weight:500;padding:5px 0;color:#fff}
   .foot-col a{position:relative;width:max-content;max-width:100%}
   .foot-col a::after{content:'';position:absolute;left:0;bottom:2px;width:100%;height:1px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
@@ -355,7 +356,7 @@
         </h1>
       </div>
       <div class="orb-photo" aria-hidden="true">
-        <img src="photo.jpg" alt="" loading="eager" width="460" height="460">
+        <img src="photo.jpg" alt="" fetchpriority="high" width="460" height="460">
       </div>
       <div class="hero-bottom">
         <div class="hero-lede">
@@ -565,28 +566,28 @@
   <div class="wrap">
     <div class="foot-cols">
       <div class="foot-col">
-        <h4>Projects</h4>
+        <h3>Projects</h3>
         <a href="https://sandhusukhdeep2.github.io/sc-prism/" target="_blank" rel="noopener">SC Prism</a>
         <a href="https://github.com/sandhusukhdeep2/sc-prism/releases" target="_blank" rel="noopener">SC Prism download</a>
         <a href="https://apps.apple.com/au/app/log-mc-truck-logbook/id6776246904" target="_blank" rel="noopener">Log Mc · App Store</a>
         <a href="https://www.orkutclub.com" target="_blank" rel="noopener">OrkutClub</a>
       </div>
       <div class="foot-col">
-        <h4>Elsewhere</h4>
+        <h3>Elsewhere</h3>
         <a href="https://github.com/sandhusukhdeep2" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/sukhdeep-singh-sandhu2/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://themeforest.net/user/slashcreative" target="_blank" rel="noopener">ThemeForest</a>
         <a href="mailto:sandhusukhdeep2@gmail.com">Email</a>
       </div>
       <div class="foot-col">
-        <h4>This site</h4>
+        <h3>This site</h3>
         <a href="#work">Selected work</a>
         <a href="#path">Experience</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
       <div class="foot-col">
-        <h4>Available for</h4>
+        <h3>Available for</h3>
         <span>Senior applied-AI roles</span>
         <span>Agent-systems teams</span>
         <span>Founding engineer</span>
