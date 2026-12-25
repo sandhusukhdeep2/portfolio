@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#0012d6;--pale:#a8b4ff;--font:'Hanken Grotesk',sans-serif;--mono:'JetBrains Mono',monospace}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{width:1200px;height:630px;overflow:hidden;font-family:var(--font)}
+  .bg{position:relative;width:1200px;height:630px;background:var(--blue);overflow:hidden}
+  .orb-big{position:absolute;width:900px;aspect-ratio:1;border-radius:50%;background:#fff;right:-320px;bottom:-420px}
+  .orb-line{position:absolute;width:560px;aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.22);right:120px;top:-260px}
+  .head{position:absolute;left:64px;top:64px;color:#fff;z-index:3;width:760px}
+  .eyebrow{font-family:var(--mono);font-size:14px;letter-spacing:.08em;color:rgba(255,255,255,.75);margin-bottom:22px}
+  h1{font-weight:400;font-size:56px;line-height:1.2;letter-spacing:-.02em}
+  h1 .pale{color:var(--pale)}
+  .pic{position:absolute;width:250px;aspect-ratio:1;border-radius:50%;right:250px;top:70px;z-index:4}
+  .pic img{position:relative;z-index:2;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:35% 25%;display:block;border:7px solid #fff;box-shadow:0 24px 60px -18px rgba(0,8,90,.5)}
+  .arc{position:absolute;inset:-17%;border-radius:50%;border:9px solid transparent;border-top-color:#8f9bff;border-right-color:#8f9bff;z-index:1}
+  .foot{position:absolute;left:64px;bottom:48px;z-index:3;display:flex;gap:18px;align-items:center}
+  .url{font-family:var(--mono);font-size:15px;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:10px 18px;border-radius:12px}
+  .avail{font-family:var(--mono);font-size:15px;color:#0b0d12;background:#fff;padding:10px 18px;border-radius:12px;font-weight:500}
+  .word{position:absolute;right:56px;bottom:38px;z-index:4;font-size:44px;font-weight:700;letter-spacing:-.02em;color:var(--blue);opacity:.9}
+</style>
+</head>
+<body>
+<div class="bg">
+  <div class="orb-line"></div>
+  <div class="orb-big"></div>
+  <div class="head">
+    <div class="eyebrow">SUKHDEEP SINGH SANDHU · NSW · AUSTRALIA</div>
+    <h1>Applied AI engineer.<br>Agent systems · MCP · iOS.<br><span class="pale">Software that proves its work.</span></h1>
+  </div>
+  <div class="pic">
+    <i class="arc"></i>
+    <img src="photo.jpg" alt="">
+  </div>
+  <div class="foot">
+    <span class="url">sandhusukhdeep2.github.io/portfolio</span>
+    <span class="avail">OPEN TO SENIOR AI ROLES</span>
+  </div>
+</div>
+</body>
+</html>
