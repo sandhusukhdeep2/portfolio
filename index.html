@@ -186,10 +186,10 @@
   @media(max-width:820px){
     header{padding-top:130px}
     .hero-wrap{min-height:0}
-    .hero-bottom{flex-direction:column;align-items:flex-start;padding-bottom:40px}
-    .orb-big{width:150vw;bottom:-46vw;right:-25vw}
+    .hero-bottom{flex-direction:column;align-items:flex-start;padding-bottom:40px;position:relative;z-index:3}
+    .orb-big{width:150vw;bottom:-124vw;right:-25vw}
     .orb-blue{display:none}
-    .orb-photo{position:relative;width:min(60vw,280px);bottom:auto;right:auto;margin:10px auto -20px;animation:fadeUp 1s ease .4s both,floaty 7s ease-in-out 1.4s infinite}
+    .orb-photo{position:relative;width:60vw;bottom:auto;right:auto;margin:24px auto -30vw;animation:fadeUp 1s ease .4s both,floaty 7s ease-in-out 1.4s infinite}
     .arcs .a2{display:none}
   }
 
@@ -399,10 +399,6 @@
           <span class="ln"><i class="dim">Software that proves its work.</i></span>
         </h1>
       </div>
-      <div class="orb-photo" aria-hidden="true">
-        <i class="arcs"><i class="a1"></i><i class="a2"></i></i>
-        <img src="photo.jpg" alt="" fetchpriority="high" width="460" height="460">
-      </div>
       <div class="hero-bottom">
         <div class="hero-lede">
           <div class="avail"><i></i>OPEN TO SENIOR APPLIED-AI &amp; AGENT-SYSTEMS ROLES · SYDNEY · MELBOURNE · REMOTE</div>
@@ -412,6 +408,10 @@
             <a class="btn btn-white" href="mailto:sandhusukhdeep2@gmail.com"><span class="ar">→</span> Email me</a>
           </div>
         </div>
+      </div>
+      <div class="orb-photo" aria-hidden="true">
+        <i class="arcs"><i class="a1"></i><i class="a2"></i></i>
+        <img src="photo.jpg" alt="" fetchpriority="high" width="460" height="460">
       </div>
     </div>
   </div>
@@ -753,7 +753,12 @@
 
   // nav readability — frosted light bar once past the hero (state change, not an animation)
   let navY = 0;
-  function measureNav(){ navY = document.querySelector('header').offsetHeight - 70; }
+  function measureNav(){
+    // flip to the frosted nav before the white hero orb can slide under the nav bar
+    const cap = innerWidth <= 820 ? innerWidth * .26
+      : Math.min(innerWidth * .52, 700) - Math.min(innerWidth * .16, 160);
+    navY = document.querySelector('header').offsetHeight - cap - 80;
+  }
   function navUpd(){ nav.classList.toggle('scrolled', scrollY > navY); }
   measureNav(); navUpd();
   let nRaf = null;
