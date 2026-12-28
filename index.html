@@ -97,7 +97,8 @@
   nav.menuOn .menu-btn::after{background:#fff}
 
   /* full-screen menu overlay */
-  .menu{position:fixed;inset:0;z-index:110;background:var(--blue);display:flex;flex-direction:column;justify-content:center;padding:90px 28px 40px;opacity:0;visibility:hidden;transition:opacity .5s ease,visibility 0s linear .5s}
+  .menu{position:fixed;inset:0;z-index:110;background:var(--blue);display:flex;flex-direction:column;justify-content:center;padding:90px 28px 40px;opacity:0;visibility:hidden;overflow-y:auto;transition:opacity .5s ease,visibility 0s linear .5s}
+  @media(max-height:600px){.menu{justify-content:flex-start}}
   .menu.open{opacity:1;visibility:visible;transition:opacity .5s ease,visibility 0s}
   .menu-links{list-style:none}
   .menu-links li{overflow:hidden}
@@ -402,7 +403,7 @@
       <div class="hero-bottom">
         <div class="hero-lede">
           <div class="avail"><i></i>OPEN TO SENIOR APPLIED-AI &amp; AGENT-SYSTEMS ROLES · SYDNEY · MELBOURNE · REMOTE</div>
-          <p>I build <strong>agent harnesses</strong> — the orchestration, verification &amp; governance layers around LLMs that make agents reliable in production. Five products shipped, solo.</p>
+          <p>I build <strong>agent harnesses</strong> — the orchestration, verification &amp; governance layers around LLMs that make agents reliable in production. Five products built solo — four shipped, one in flight.</p>
           <div class="btn-row hero-cta">
             <a class="btn btn-white" href="#work"><span class="ar">→</span> See my work</a>
             <a class="btn btn-white" href="mailto:sandhusukhdeep2@gmail.com"><span class="ar">→</span> Email me</a>
@@ -661,12 +662,20 @@
   const menu = document.getElementById('menu');
   const menuBtn = document.getElementById('menuBtn');
   const nav = document.querySelector('nav');
+  const background = [
+    document.querySelector('.skip'),
+    document.querySelector('.brand'),
+    document.querySelector('header'),
+    document.querySelector('main'),
+    document.querySelector('footer')
+  ].filter(Boolean);
   let menuTimer = null;
   function setMenu(open){
     const was = menu.classList.contains('open');
+    if(open === was) return;
     clearTimeout(menuTimer);
     if(open){ menu.classList.remove('closing'); menu.classList.add('open'); }
-    else if(was){
+    else {
       menu.classList.remove('open');
       menu.classList.add('closing');          // links slide down before the curtain fades
       menuTimer = setTimeout(()=>menu.classList.remove('closing'), 750);
@@ -676,10 +685,21 @@
     menuBtn.textContent = open ? 'Close' : 'Menu';
     document.body.classList.toggle('lock', open);
     nav.classList.toggle('menuOn', open);
+    background.forEach(el=>{ el.inert = open; });
+    if(open) menu.querySelector('a').focus();
+    else menuBtn.focus();
   }
   menuBtn.addEventListener('click', ()=>setMenu(!menu.classList.contains('open')));
   menu.addEventListener('click', (ev)=>{ if(ev.target.closest('a')) setMenu(false); });
-  addEventListener('keydown', (ev)=>{ if(ev.key === 'Escape') setMenu(false); });
+  addEventListener('keydown', (ev)=>{
+    if(ev.key === 'Escape'){ setMenu(false); return; }
+    if(ev.key === 'Tab' && menu.classList.contains('open')){
+      const links = [...menu.querySelectorAll('a')];
+      const last = links[links.length - 1];
+      if(!ev.shiftKey && document.activeElement === last){ ev.preventDefault(); menuBtn.focus(); }
+      else if(ev.shiftKey && document.activeElement === menuBtn){ ev.preventDefault(); last.focus(); }
+    }
+  });
 
   // scroll reveal
   const io = new IntersectionObserver((es)=>{

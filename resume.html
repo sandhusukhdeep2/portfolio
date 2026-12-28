@@ -72,6 +72,15 @@
   .back:hover{color:var(--blue)}
 
   @page{size:A4;margin:0}
+  @media screen and (max-width:800px){
+    .page{width:100%;min-height:0;margin:0;box-shadow:none}
+    .head{padding:24px;flex-direction:column;align-items:flex-start;gap:16px}
+    .body{padding:24px}
+    .job,.edu{grid-template-columns:1fr;gap:8px}
+    .skills{grid-template-columns:1fr}
+    .dl,.back{display:none}
+    .head .contact{overflow-wrap:anywhere}
+  }
   @media print{
     body{background:#fff}
     .page{margin:0;box-shadow:none;page-break-after:always}
